@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+food.csv
+menu.csv
+order_items.csv
+orders.csv
+restaurant.csv
+reviews.csv
+users.csv
+profiles.yml
+.env
+test_check_models.py
+review_embeddings.parquet
+logs
+airflow/logs
